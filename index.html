@@ -204,6 +204,16 @@
     width:calc(50% - 7px); min-width:220px; flex:1;
     border:1px solid var(--line-strong); background:#fff;
   }
+  .project-figs-stack{display:flex; flex-direction:column; gap:18px; margin-top:16px;}
+  .project-figs-stack figure{margin:0;}
+  .project-figs-stack img{
+    width:100%; display:block;
+    border:1px solid var(--line-strong); background:#fff;
+  }
+  .project-figs-stack figcaption{
+    margin-top:8px; font-family:'IBM Plex Mono', monospace; font-size:11.5px;
+    color:var(--ink-faint); letter-spacing:0.02em; line-height:1.5;
+  }
 
   /* PROJECT LINK */
   .project-link{
@@ -446,6 +456,20 @@
           <div class="project-title">Drift-field characterization of a μ-RWELL detector</div>
           <div class="project-org">TACTIC Collaboration — University of York, Summer 2026</div>
           <p class="project-desc">Analyzed alpha-particle tracks in a gaseous μ-RWELL detector under varying drift-field conditions across two gas mixtures (Ar:CO2 and He:CO2), building a custom ROOT/C++ analysis pipeline to extract and compare timing and energy variables run by run.</p>
+          <div class="project-figs-stack">
+            <figure>
+              <img src="images/tactic-schematic.png" alt="TPC lab setup and technical schematic of the Proto-X detector with Micro-RWELL readout">
+              <figcaption>Proto-X active-target TPC: lab setup (top) and technical schematic of the segmented Micro-RWELL readout and drift region (bottom).</figcaption>
+            </figure>
+            <figure>
+              <img src="images/tactic-drift-trends.png" alt="Timing and energy variables vs. drift voltage, He:CO2 750 mbar, showing strong R² fits for timing and weaker for energy">
+              <figcaption>rtimes, triggerTimes and trigDiff vs. drift field (He:CO2, 750 mbar) — clean R² &gt; 0.98 fits on the timing side, weaker on energy, matching the pattern seen across every gas and pressure tested.</figcaption>
+            </figure>
+            <figure>
+              <img src="images/tactic-vdrop-comparison.png" alt="Bar chart comparing R² of drift-field fits between Ar:CO2 at 1000 mbar and He:CO2 at 750 mbar">
+              <figcaption>The same pattern recurs across two different gases, pressures and sessions: tight timing fits, weaker but present energy fits.</figcaption>
+            </figure>
+          </div>
           <div class="tags">
             <span class="tag">ROOT / C++</span>
             <span class="tag">Detector physics</span>
@@ -461,9 +485,19 @@
           <div class="project-org">TRIUMF &amp; University of York, Summer 2026</div>
           <p class="project-desc">Built a dual-channel radio-TLC quality-control pipeline and the software to fit its 4-isotope alpha spectra, then used it to compare chelator systems for targeted alpha-particle cancer therapy — evaluating how completely and how stably each one binds Ac-225.</p>
           <p class="project-stat">Headline result: a crown-ether ligand reached <strong>99.3%</strong> radiochemical yield, vs <strong>58%</strong> for standard DOTA chelation.</p>
-          <div class="project-figs">
-            <img src="images/ac225-yield.jpg" alt="Bar chart: radiochemical yield, 58% for DOTA vs 99.3% for crown-ether chelation">
-            <img src="images/ac225-spectrum.jpg" alt="Fitted four-isotope alpha pulse-height spectrum, showing Po-213, At-217, Fr-221 and Ac-225 cleanly separated">
+          <div class="project-figs-stack">
+            <figure>
+              <img src="images/ac225-deconvolution.png" alt="Alpha spectroscopy deconvolution summary: fitted isotopic spectrum, model parameters and derived activity concentrations for Ac-225, Fr-221, At-217 and Po-213">
+              <figcaption>Full deconvolution of the 4-isotope decay chain: fitted spectrum, Crystal Ball model parameters and derived activity concentrations for each daughter.</figcaption>
+            </figure>
+            <figure>
+              <img src="images/ac225-resolution-width.png" alt="Table and bar chart of weighted-mean fitted resolution width by channel and chelator">
+              <figcaption>Weighted-mean resolution width by channel and chelator — comparing DOTA against two Macropa concentrations across both detector channels.</figcaption>
+            </figure>
+            <figure>
+              <img src="images/ac225-correlation-matrix.png" alt="Correlation matrix heatmap between fitted Crystal Ball parameters, illustrating parameter degeneracies">
+              <figcaption>Correlation matrix between fitted parameters — the strong off-diagonal terms reveal the Crystal Ball degeneracies that had to be handled during fitting.</figcaption>
+            </figure>
           </div>
           <div class="tags">
             <span class="tag">Nuclear medicine</span>
