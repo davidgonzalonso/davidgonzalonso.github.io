@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>David González Alonso — Engineering Physics</title>
-<meta name="description" content="Portfolio of David González Alonso, Engineering Physics student at UPC — detector physics and nuclear medicine research.">
+<meta name="description" content="Portfolio of David González Alonso, Engineering Physics student at UPC — Rydberg-atom RF sensing, detector physics, nuclear medicine data analysis and hands-on instrumentation.">
 <link rel="icon" type="image/png" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -267,6 +267,15 @@
   .project-title{font-family:'Fraunces', serif; font-size:23px; font-weight:500;}
   .project-org{font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--cyan); margin-top:6px; letter-spacing:0.02em;}
   .project-desc{color:var(--ink-dim); margin-top:14px; max-width:64ch; font-size:15px;}
+  .gallery{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:16px;}
+  .gallery figure{margin:0; position:relative; overflow:hidden; border:1px solid var(--line);}
+  .gallery img{width:100%; height:190px; object-fit:cover; display:block; filter:saturate(0.92); transition:transform .4s;}
+  .gallery figure:hover img{transform:scale(1.04);}
+  .gallery figcaption{font-family:'IBM Plex Mono', monospace; font-size:10.5px; color:var(--ink-faint); padding:6px 8px; background:var(--bg-panel-2);}
+  .gallery.two{grid-template-columns:repeat(2,1fr);}
+  .gallery.two img{height:240px;}
+  .status-pill{display:inline-block; font-family:'IBM Plex Mono', monospace; font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; color:#12181C; background:var(--cyan); padding:2px 8px; margin-left:10px; vertical-align:middle;}
+  @media (max-width:820px){ .gallery{grid-template-columns:repeat(2,1fr);} .gallery img{height:150px;} }
   .tags{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px;}
   .tag{
     font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--ink-dim);
@@ -348,6 +357,7 @@
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#research">Research</a></li>
+      <li><a href="#labs">Labs</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#honors">Honors</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -360,7 +370,7 @@
   <div class="wrap hero-content">
     <div class="eyebrow">Engineering Physics · UPC Barcelona</div>
     <h1 class="hero-title">If you feel <em>curious</em> about something, you must do something about it.</h1>
-    <p class="hero-sub">I'm David — an Engineering Physics student who keeps ending up at the intersection of detectors, data, and things that don't obviously belong together.</p>
+    <p class="hero-sub">I'm David — an Engineering Physics student at UPC who keeps ending up at the intersection of detectors, data, and things that don't obviously belong together. Right now: building an atom-based radio-frequency sensor with Rydberg atoms.</p>
     <div class="hero-cta">
       <a class="btn btn-primary" href="#research">See the research →</a>
       <a class="btn btn-ghost" href="#contact">Get in touch</a>
@@ -387,9 +397,9 @@
       <div class="path-labels">
         <span class="path-label"><i style="background:#E8A33D"></i>Detector physics</span>
         <span class="path-label"><i style="background:#5FC9D6"></i>Nuclear medicine</span>
-        <span class="path-label"><i style="background:#E8A33D"></i>Quantum foundations</span>
+        <span class="path-label"><i style="background:#E8A33D"></i>Quantum sensing</span>
         <span class="path-label"><i style="background:#5FC9D6"></i>Instrumentation</span>
-        <span class="path-label"><i style="background:#9FB0AC"></i>Leadership</span>
+        <span class="path-label"><i style="background:#9FB0AC"></i>Hands-on engineering</span>
       </div>
     </div>
   </div>
@@ -412,9 +422,9 @@
     </div>
     <div class="about-grid">
       <div class="about-body reveal">
-        <p>I started my degree in <strong>Biomedical Engineering</strong> at the Universitat de Girona, ranking 1st in my class. A year in, I realized I wanted more breadth and depth — so I switched into <strong>Engineering Physics</strong> at UPC, where I'm now entering my third year.</p>
-        <p>What connects the two: I like understanding how and why things work, then testing that understanding against real data — whether that's a detector signal or a decay chain. In the summer of 2026 I took that curiosity to the <strong>University of York</strong>, working on two research projects at once.</p>
-        <p>Outside the lab, I sit on my university's student council, tutor high schoolers and early-university students in five subjects, and spent two years in technical retail — which taught me as much about explaining things clearly as any lecture did.</p>
+        <p>I started my degree in <strong>Biomedical Engineering</strong> at the Universitat de Girona, ranking 1st in my class. A year in, I realized I wanted more breadth and depth — so I switched into <strong>Engineering Physics</strong> at UPC, where I'm now in my third year.</p>
+        <p>What connects the two: I like understanding how and why things work, then testing that understanding against real data — whether that's a detector signal or a decay chain. In the summer of 2026 I took that curiosity to the <strong>University of York</strong>, working on two research projects at once — and since November 2026 I've been part of a research-initiation grant at UPC building a radio-frequency sensor based on Rydberg atoms.</p>
+        <p>Outside the lab, I help build a student rocket with AESS (UPC's aerospace and electronics association), volunteer every year in my former high school's food-bank campaign, and have spent time on my school's student council. I also tutored STEM subjects for six years and spent two years in technical retail — which taught me as much about explaining things clearly as any lecture did.</p>
       </div>
       <div class="facts reveal">
         <div class="about-photo">
@@ -435,7 +445,7 @@
         </div>
         <div>
           <div class="fact-label">Tools</div>
-          <div class="fact-value">Python · C++ · MATLAB · ROOT</div>
+          <div class="fact-value">Python · C++ · MATLAB · ROOT · KiCad · Arduino</div>
         </div>
       </div>
     </div>
@@ -452,6 +462,31 @@
 
       <div class="project reveal">
         <div class="project-index">01</div>
+        <div>
+          <div class="project-title">Radio-frequency sensor with Rydberg atoms <span class="status-pill">Ongoing</span></div>
+          <div class="project-org">INIREC research grant — Signal Theory &amp; Communications (TSC), UPC · Prof. Adriano Camps · since Nov 2026</div>
+          <p class="project-desc">Rydberg atoms — atoms with an electron excited to a very high energy level — are extraordinarily sensitive to electric fields. Using electromagnetically induced transparency (EIT) in a rubidium-87 vapour cell, a 780 nm probe laser and a 480 nm coupling laser open a narrow transparency window; an incoming RF field splits that window in two, and the splitting measures the field directly. With my teammates Mario San Pedro and Pol Gonzalo, I'm building and aligning the optical setup, starting from Rb-87 Doppler absorption spectroscopy at 780 nm.</p>
+          <div class="project-figs-stack">
+            <figure>
+              <img src="images/rydberg-poster.jpg" alt="Poster summarizing the Rydberg-atom RF sensor: EIT theory, optical setup and energy levels">
+              <figcaption>Project overview: EIT theory, the optical layout (probe, AOM, Rb-87 cell, coupling laser, detector) and the Rydberg energy-level scheme.</figcaption>
+            </figure>
+          </div>
+          <div class="gallery">
+            <figure><img src="images/rydberg-setup.jpg" alt="Optical table with the Rydberg sensor setup"><figcaption>Optical table</figcaption></figure>
+            <figure><img src="images/rydberg-setup-2.jpg" alt="Laser controller and optical components"><figcaption>Laser &amp; control electronics</figcaption></figure>
+            <figure><img src="images/rydberg-optics.jpg" alt="Close-up of optical mounts and beam splitters"><figcaption>Alignment optics</figcaption></figure>
+          </div>
+          <div class="tags">
+            <span class="tag">Quantum sensing</span>
+            <span class="tag">Laser spectroscopy</span>
+            <span class="tag">Optics alignment</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project reveal">
+        <div class="project-index">02</div>
         <div>
           <div class="project-title">Drift-field characterization of a μ-RWELL detector</div>
           <div class="project-org">TACTIC Collaboration — University of York, Summer 2026</div>
@@ -479,12 +514,12 @@
       </div>
 
       <div class="project reveal">
-        <div class="project-index">02</div>
+        <div class="project-index">03</div>
         <div>
           <div class="project-title">Quality control &amp; kinetic analysis of Ac-225 radiopharmaceuticals</div>
           <div class="project-org">TRIUMF &amp; University of York, Summer 2026</div>
-          <p class="project-desc">Built a dual-channel radio-TLC quality-control pipeline and the software to fit its 4-isotope alpha spectra, then used it to compare chelator systems for targeted alpha-particle cancer therapy — evaluating how completely and how stably each one binds Ac-225.</p>
-          <p class="project-stat">Headline result: a crown-ether ligand reached <strong>99.3%</strong> radiochemical yield, vs <strong>58%</strong> for standard DOTA chelation.</p>
+          <p class="project-desc">Team project on the TRIUMF alpha-TLC radiochemistry programme: fitting the overlapping four-isotope alpha spectra (Ac-225, Fr-221, At-217, Po-213) recorded by a dual-channel radio-TLC sensor, and using them to compare chelators for targeted alpha-particle cancer therapy. Macropa labels Ac-225 almost completely within minutes at room temperature, while Ab-DOTA needs heat and time but stays stable for days; a recoil-driven loss of the daughter Po-213 appears with every chelator. I compiled the team's results into the full technical report (80+ pages), including the synthetic-data validation of the fitting pipeline.</p>
+          <p class="project-stat">Preliminary TRIUMF screening: a crown-ether ligand reached <strong>99.3%</strong> radiochemical yield, vs <strong>58%</strong> for standard DOTA chelation.</p>
           <div class="project-figs-stack">
             <figure>
               <img src="images/ac225-deconvolution.png" alt="Alpha spectroscopy deconvolution summary: fitted isotopic spectrum, model parameters and derived activity concentrations for Ac-225, Fr-221, At-217 and Po-213">
@@ -509,7 +544,26 @@
       </div>
 
       <div class="project reveal">
-        <div class="project-index">03</div>
+        <div class="project-index">04</div>
+        <div>
+          <div class="project-title">Light-following robot with a custom PCB</div>
+          <div class="project-org">Engineering Physics Projects I, UPC — with Gerard Montes · Fall 2026</div>
+          <p class="project-desc">A small vehicle that steers itself towards a light source. Two angled LDRs (characterized in the lab) feed an Arduino Nano, which applies a software light threshold to reject ambient light and drives two DC gear motors through a dedicated motor driver. The design evolved from a purely analog transistor version simulated in Tinkercad to the final microcontroller-based circuit, laid out as a custom printed circuit board in KiCad. The prototype works and was validated by the professor.</p>
+          <div class="gallery">
+            <figure><img src="images/robot.jpg" alt="Assembled light-following robot"><figcaption>Assembled prototype</figcaption></figure>
+            <figure><img src="images/robot-pcb.jpg" alt="Soldered custom PCB"><figcaption>Custom PCB, assembled</figcaption></figure>
+            <figure><img src="images/robot-pcb-3d.jpg" alt="3D render of the PCB in KiCad"><figcaption>KiCad 3D render</figcaption></figure>
+          </div>
+          <div class="tags">
+            <span class="tag">Arduino</span>
+            <span class="tag">KiCad / PCB design</span>
+            <span class="tag">Sensors &amp; control</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project reveal">
+        <div class="project-index">05</div>
         <div>
           <div class="project-title">Copenhagen vs. Many-Worlds: an interview with Jim Al-Khalili</div>
           <div class="project-org">Quantum Physics coursework, UPC — with Eloi Vitalla &amp; Gerard Montes</div>
@@ -523,7 +577,7 @@
       </div>
 
       <div class="project reveal">
-        <div class="project-index">04</div>
+        <div class="project-index">06</div>
         <div>
           <div class="project-title">XPS surface characterization &amp; peak fitting</div>
           <div class="project-org">Instrumentació Científica, UPC</div>
@@ -538,7 +592,7 @@
       </div>
 
       <div class="project reveal">
-        <div class="project-index">05</div>
+        <div class="project-index">07</div>
         <div>
           <div class="project-title">Impedance spectroscopy of an R-C circuit</div>
           <div class="project-org">Instrumentació, UPC — with Marcel Vilaró</div>
@@ -552,7 +606,7 @@
       </div>
 
       <div class="project reveal">
-        <div class="project-index">06</div>
+        <div class="project-index">08</div>
         <div>
           <div class="project-title">Socio-Biological Analysis: humans and ant societies</div>
           <div class="project-org">La Salle Girona — Best High School Research Thesis</div>
@@ -566,25 +620,67 @@
 
   <hr class="divider">
 
+  <section id="labs">
+    <div class="section-head reveal">
+      <div class="eyebrow">03 — In the lab</div>
+      <h2 class="section-title">Learning physics with my hands.</h2>
+    </div>
+    <p class="about-body reveal" style="max-width:720px;color:var(--ink-dim)">A selection from my lab coursework at UPC: wave optics (diffraction, interference, Michelson and Fabry-Pérot interferometry, polarization), nanoscale instrumentation with a dual-beam SEM-FIB microscope, and analog/digital electronics. Every one of these ended in a written report with its own data analysis.</p>
+    <div class="gallery reveal">
+      <figure><img src="images/optics-diffraction.jpg" alt="Laser diffraction pattern"><figcaption>Diffraction of a laser beam</figcaption></figure>
+      <figure><img src="images/optics-rings.jpg" alt="Interference rings"><figcaption>Interference rings</figcaption></figure>
+      <figure><img src="images/optics-interferometer.jpg" alt="Interferometer setup"><figcaption>Interferometry setup</figcaption></figure>
+      <figure><img src="images/optics-air-wedge.jpg" alt="Air-wedge interference fringes"><figcaption>Air-wedge fringes</figcaption></figure>
+      <figure><img src="images/optics-spectrometer.jpg" alt="Mercury lamp and spectrometer"><figcaption>Hg-lamp spectroscopy</figcaption></figure>
+      <figure><img src="images/optics-polarimeter.jpg" alt="Polarimeter"><figcaption>Polarization &amp; Malus's law</figcaption></figure>
+      <figure><img src="images/sem-structure.jpg" alt="SEM image of a micro-structure"><figcaption>SEM-FIB imaging</figcaption></figure>
+      <figure><img src="images/sem-screen.jpg" alt="SEM screens during FIB milling"><figcaption>FIB nanostructuring</figcaption></figure>
+      <figure><img src="images/robot-blocks.jpg" alt="Block diagram of the robot electronics"><figcaption>System design</figcaption></figure>
+    </div>
+  </section>
+
+  <hr class="divider">
+
   <section id="experience">
     <div class="section-head reveal">
-      <div class="eyebrow">03 — Experience</div>
+      <div class="eyebrow">04 — Experience</div>
       <h2 class="section-title">Beyond the lab.</h2>
     </div>
     <div class="timeline">
 
       <div class="t-item reveal">
-        <div class="t-date">SEPT 2023 — PRESENT</div>
-        <div class="t-role">Student Representative &amp; Standing Committee Member</div>
-        <div class="t-org">Telecommunications Student Council, UPC</div>
-        <div class="t-desc">Elected liaison between students and faculty; contributes to institutional decision-making and student representation on the council's standing committee.</div>
+        <div class="t-date">NOV 2026 — PRESENT</div>
+        <div class="t-role">Undergraduate Research Intern — Rydberg-Atom RF Sensing</div>
+        <div class="t-org">INIREC grant, Signal Theory &amp; Communications (TSC), UPC</div>
+        <div class="t-desc">Building the optical setup of an atom-based radio-frequency sensor under Prof. Adriano Camps, starting with Rb-87 laser spectroscopy at 780 nm.</div>
       </div>
 
       <div class="t-item reveal">
-        <div class="t-date">2020 — PRESENT</div>
-        <div class="t-role">Private STEM Tutor</div>
-        <div class="t-org">Self-employed, Girona</div>
-        <div class="t-desc">Tutoring in Mathematics, Physics, Chemistry, Biology and History for high school and early-university students, with a consistent record of academic improvement.</div>
+        <div class="t-date">OCT 2026 — PRESENT</div>
+        <div class="t-role">Member — Rocketry Project &amp; Sponsor Content</div>
+        <div class="t-org">IEEE AESS UPC</div>
+        <div class="t-desc">Contributing to a student-built rocket and producing short video content to promote the project — which helped secure a sponsor funding the rocket's materials.</div>
+      </div>
+
+      <div class="t-item reveal">
+        <div class="t-date">JUN 2026 — AUG 2026</div>
+        <div class="t-role">Visiting Student Researcher</div>
+        <div class="t-org">University of York, UK</div>
+        <div class="t-desc">Two parallel summer projects: drift-field characterization of a μ-RWELL gaseous detector (TACTIC) and alpha-spectrum analysis for Ac-225 radiopharmaceutical quality control (TRIUMF).</div>
+      </div>
+
+      <div class="t-item reveal">
+        <div class="t-date">2025 — PRESENT</div>
+        <div class="t-role">Volunteer — Annual Food Drive</div>
+        <div class="t-org">Food Bank campaign with La Salle Girona</div>
+        <div class="t-desc">Volunteering every day of the campaign at the supermarkets assigned to the school, informally coordinating the rest of the volunteers.</div>
+      </div>
+
+      <div class="t-item reveal">
+        <div class="t-date">2024 — 2025</div>
+        <div class="t-role">Student Grantee &amp; Standing Committee Member</div>
+        <div class="t-org">Telecommunications Student Council (DAT), UPC</div>
+        <div class="t-desc">Represented students in the delegation's plenary sessions and coordinated administrative tasks and internal communications.</div>
       </div>
 
       <div class="t-item reveal">
@@ -595,8 +691,15 @@
       </div>
 
       <div class="t-item reveal">
+        <div class="t-date">2020 — 2026</div>
+        <div class="t-role">Private STEM Tutor</div>
+        <div class="t-org">Self-employed, Girona</div>
+        <div class="t-desc">Six years tutoring Mathematics, Physics, Chemistry, Biology and History for high-school and early-university students.</div>
+      </div>
+
+      <div class="t-item reveal">
         <div class="t-date">SEPT 2022 — JUN 2023</div>
-        <div class="t-role">Student Representative</div>
+        <div class="t-role">Class Representative</div>
         <div class="t-org">Universitat de Girona</div>
         <div class="t-desc">Elected representative acting as a liaison between students and faculty to optimize academic processes.</div>
       </div>
@@ -608,16 +711,20 @@
 
   <section id="honors">
     <div class="section-head reveal">
-      <div class="eyebrow">04 — Honors &amp; Education</div>
+      <div class="eyebrow">05 — Honors &amp; Education</div>
       <h2 class="section-title">Recognitions along the way.</h2>
     </div>
     <div class="honors-grid reveal">
+      <div class="honor">
+        <div class="honor-title">Santander Scholarship (2nd consecutive)</div>
+        <div class="honor-meta">Santander Open Academy — 2026</div>
+      </div>
       <div class="honor">
         <div class="honor-title">Santander Academic Excellence Scholarship</div>
         <div class="honor-meta">UPC — 2025</div>
       </div>
       <div class="honor">
-        <div class="honor-title">3 Honors Distinctions, 1st year</div>
+        <div class="honor-title">Honors Distinctions (3 in 1st year)</div>
         <div class="honor-meta">Engineering Physics, UPC — 2025</div>
       </div>
       <div class="honor">
@@ -636,6 +743,10 @@
         <div class="honor-title">10.0 GPA &amp; top academic distinction</div>
         <div class="honor-meta">High school, La Salle Girona — 2022</div>
       </div>
+      <div class="honor">
+        <div class="honor-title">Best High School Research Thesis</div>
+        <div class="honor-meta">La Salle Girona — 2022</div>
+      </div>
     </div>
   </section>
 
@@ -643,7 +754,7 @@
 
   <section id="skills-section">
     <div class="section-head reveal">
-      <div class="eyebrow">05 — Skills</div>
+      <div class="eyebrow">06 — Skills</div>
       <h2 class="section-title">What I work with.</h2>
     </div>
     <div class="skills-cols reveal">
@@ -654,6 +765,7 @@
           <li>C++</li>
           <li>MATLAB</li>
           <li>ROOT</li>
+          <li>KiCad &amp; Arduino</li>
         </ul>
       </div>
       <div>
@@ -662,6 +774,7 @@
           <li>Data Analysis</li>
           <li>Detector Physics</li>
           <li>Statistical Fitting</li>
+          <li>Optics &amp; Laser Alignment</li>
           <li>Scientific Writing</li>
         </ul>
       </div>
@@ -686,16 +799,16 @@
 
 <footer id="contact">
   <div class="wrap">
-    <div class="eyebrow reveal">06 — Contact</div>
+    <div class="eyebrow reveal">07 — Contact</div>
     <h2 class="contact-title reveal">Curious about something? Let's talk.</h2>
     <div class="contact-links reveal">
       <a href="mailto:david.gonzalez.alonso@estudiantat.upc.edu">david.gonzalez.alonso@estudiantat.upc.edu</a>
-      <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://www.linkedin.com/in/davidgonzalezalonso" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a href="https://github.com/davidgonzalonso" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
     <div class="footer-meta">
       <span>David González Alonso — Girona, Spain</span>
-      <span>Last updated 2026</span>
+      <span>Last updated December 2026</span>
     </div>
   </div>
 </footer>
