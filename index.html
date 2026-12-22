@@ -88,14 +88,14 @@
   }
   .hero-portrait{
     position:absolute; z-index:1; pointer-events:none;
-    right:max(0px, calc((100vw - 1240px)/2)); bottom:0;
+    right:max(0px, calc((100vw - 1240px)/2)); top:70px;
     height:min(84svh, 820px); width:auto;
     mix-blend-mode:screen; opacity:0.95;
     animation:heroFloat 9s ease-in-out infinite;
   }
   @keyframes heroFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
   @media (min-width:1101px){h1.hero-title{max-width:640px;} .hero-sub{max-width:470px;}}
-  @media (max-width:1100px){.hero-portrait{opacity:0.6; right:-8vw;}}
+  @media (max-width:1100px){.hero-portrait{opacity:0.7; right:-3vw;}}
   @media (max-width:700px){.hero-portrait{opacity:0.18; height:70svh; right:-30vw;}}
   @media (prefers-reduced-motion:reduce){.hero-portrait{animation:none}}
   .hero-content{position:relative; z-index:2;}
